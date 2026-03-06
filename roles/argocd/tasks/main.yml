@@ -11,7 +11,7 @@
   environment:
     KUBECONFIG: /root/.kube/config
   register: argocd_install
-  ignore_errors: yes  # Игнорируем ошибки CRD
+  ignore_errors: yes
 
 - name: Change ArgoCD server to NodePort
   shell: |
