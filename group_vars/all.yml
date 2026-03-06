@@ -1,0 +1,19 @@
+---
+# Версии ПО
+k3s_version: v1.30.5+k3s1
+argocd_version: stable
+helm_version: 3.14.0
+
+# Репозиторий с вашим кодом
+git_repo: https://github.com/kamushkinael/dz7.git
+git_branch: main
+
+# Настройки приложения
+flask_app_port: 80
+postgres_user: user
+postgres_password: password
+postgres_db: mydb
+redis_password: ""
+
+# Настройки мониторинга
+grafana_admin_password: prom-operator
