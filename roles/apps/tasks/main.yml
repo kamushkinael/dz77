@@ -37,7 +37,7 @@
   debug:
     msg:
       - "========================================="
-      - "✅ Деплой завершен!"
+      - "Деплой забахан"
       - "========================================="
       - "ArgoCD UI: http://{{ ansible_host }}:{{ argocd_port.stdout }}"
       - "Login: admin | Password: {{ argocd_password.stdout }}"
